@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Geodle Stern-Dropdown
 // @namespace    https://github.com/jagodzinska/geodle_dropdown
-// @version      1.0.0
+// @version      1.1.0
 // @description  Stern (*) ins Geodle-Suchfeld tippen zeigt alle noch möglichen Länder als Dropdown. Auswahl löst den normalen Rateversuch der Seite aus.
 // @author       jago/claude
 // @license      MIT
@@ -277,6 +277,8 @@
   }
 
   // ---- Eigenes Dropdown (gleiche Tailwind-Klassen wie das Original) -
+  // Klassen 1:1 aus dem Original übernehmen: Die Seite liefert nur CSS für
+  // Klassen, die sie selbst benutzt (z. B. gibt es max-h-60 nicht mehr).
   const close = () => document.getElementById(LIST_ID)?.remove();
 
   function open(input) {
@@ -295,13 +297,13 @@
     box.id = LIST_ID;
     box.dataset.allowWheel = 'true';
     box.className =
-      'absolute top-full left-0 right-0 mt-2 bg-card border-2 border-border rounded-xl overflow-hidden max-h-60 overflow-y-auto z-50 shadow-neo touch-pan-y [-webkit-overflow-scrolling:touch]';
+      'absolute top-full left-0 right-0 mt-1 max-h-[210px] overflow-y-auto rounded-[10.5px] border border-border bg-card z-50 touch-pan-y [-webkit-overflow-scrolling:touch]';
 
     for (const { name } of entries) {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className =
-        'w-full px-4 py-3 flex items-center gap-3 hover:bg-secondary transition-colors text-left border-b border-border last:border-0';
+        'flex min-h-12 w-full items-center gap-3 border-b border-border px-4 py-3 text-left last:border-0 hover:bg-secondary';
       const span = document.createElement('span');
       span.className = 'font-sans font-semibold text-foreground sm:text-lg';
       span.textContent = name;
