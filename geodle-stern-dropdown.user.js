@@ -1,10 +1,14 @@
 // ==UserScript==
 // @name         Geodle Stern-Dropdown
 // @namespace    https://github.com/jagodzinska/geodle_dropdown
-// @version      1.1.0
+// @version      1.1.1
 // @description  Stern (*) ins Geodle-Suchfeld tippen zeigt alle noch möglichen Länder als Dropdown. Auswahl löst den normalen Rateversuch der Seite aus.
 // @author       jago/claude
 // @license      MIT
+// @homepageURL  https://github.com/jagodzinska/geodle_dropdown
+// @supportURL   https://github.com/jagodzinska/geodle_dropdown/issues
+// @downloadURL  https://raw.githubusercontent.com/jagodzinska/geodle_dropdown/main/geodle-stern-dropdown.user.js
+// @updateURL    https://raw.githubusercontent.com/jagodzinska/geodle_dropdown/main/geodle-stern-dropdown.user.js
 // @match        https://geotrivia.com/*
 // @icon         https://geotrivia.com/favicon.ico
 // @run-at       document-idle
